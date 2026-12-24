@@ -1,2 +1,13 @@
 # github-practice
 Git Hubの基本操作を練習するためのリポジトリ
+# GitHub Practice
+
+## About
+GitHubの基本操作を学ぶための練習用リポジトリです。
+
+## Learning Goals
+- Repositoryの作成
+- ファイルの編集
+- Commitの理解
+- Branchの操作
+- Pull Requestの理解
