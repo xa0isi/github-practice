@@ -11,3 +11,8 @@ GitHubの基本操作を学ぶための練習用リポジトリです。
 - Commitの理解
 - Branchの操作
 - Pull Requestの理解
+## Branch Practice
+
+現在、feature/practiceブランチで作業しています。
+
+この変更はmainブランチにはまだ反映されていません。
