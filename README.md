@@ -26,3 +26,9 @@ MacからREADME.mdを編集しました！
 ## Issue #2: Player Movement
 
 プレイヤーの移動機能を実装する。
+
+## Enemy HP System
+
+敵キャラクターの最大HPを設定する。
+ダメージを受けるとHPを減らす。
+HPが0になると敵キャラクターは倒れる。
