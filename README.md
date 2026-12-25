@@ -32,3 +32,7 @@ MacからREADME.mdを編集しました！
 敵キャラクターの最大HPを設定する。
 ダメージを受けるとHPを減らす。
 HPが0になると敵キャラクターは倒れる。
+
+## GitHub Actions Test
+
+Pull Request時の自動チェックをテストしています。
