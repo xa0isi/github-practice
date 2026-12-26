@@ -45,4 +45,4 @@ Pull Request時の自動チェックをテストしています。
 
 ## Real Conflict Practice
 
-プレイヤーの移動速度：未設定
+プレイヤーの移動速度：8
