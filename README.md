@@ -1,4 +1,4 @@
-# github-practice
+プレイヤーの移動速度：ゲームバランスを確認して決定する## github-practice
 Git Hubの基本操作を練習するためのリポジトリ
 # GitHub Practice
 
@@ -45,4 +45,4 @@ Pull Request時の自動チェックをテストしています。
 
 ## Real Conflict Practice
 
-プレイヤーの移動速度：8
+プレイヤーの移動速度：ゲームバランスを確認して決定する。
