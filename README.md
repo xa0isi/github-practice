@@ -45,4 +45,4 @@ Pull Request時の自動チェックをテストしています。
 
 ## Rebase Conflict Practice
 
-プレイヤーの移動速度は5に設定する。
+プレイヤーの移動速度は8に設定する。
