@@ -46,3 +46,7 @@ Pull Request時の自動チェックをテストしています。
 ## Push Rejected Practice
 
 これはPush拒否を練習するための変更です。
+
+## Remote Change
+
+これはGitHub上で直接追加した変更です。
